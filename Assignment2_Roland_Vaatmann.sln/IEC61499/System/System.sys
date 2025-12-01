@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE System SYSTEM "../LibraryElement.dtd">
+<System Name="System" Comment="System Configuration">
+  <Attribute Name="System.Device.FolderPath" Value="DEV0,DEV1" />
+  <Identification Standard="61499-1" />
+  <VersionInfo Organization="nxtControl GmbH" Version="0.0" Author="Andrei" Date="6/3/2016" />
+  <Application ID="A4ABD8400116F035" Name="APP1">
+    <SubAppNetwork>
+      <SubApp ID="6F8EB6D0B3250F1" Name="CTL" Type="ControlSBA" x="1040" y="500" Namespace="Main" />
+      <FB ID="2EBC4BA4FDEFFE6B" Name="ElevatorSystem" Type="Model" x="2220" y="500" Namespace="Main" />
+      <EventConnections>
+        <Connection Source="CTL.CNF" Destination="ElevatorSystem.REQ" />
+        <Connection Source="ElevatorSystem.CNF" Destination="CTL.REQ" dx1="79.0625" dx2="40" dy="-240">
+          <AvoidsNodes>false</AvoidsNodes>
+        </Connection>
+        <Connection Source="ElevatorSystem.INITO" Destination="CTL.INIT" dx1="49.0625" dx2="30" dy="-110" />
+      </EventConnections>
+      <DataConnections>
+        <Connection Source="CTL.LightON_Button0" Destination="ElevatorSystem.LightON_Button0" />
+        <Connection Source="CTL.LightON_Button1" Destination="ElevatorSystem.LightON_Button1" />
+        <Connection Source="CTL.LightON_Button2" Destination="ElevatorSystem.LightON_Button2" />
+        <Connection Source="CTL.LightON_Panel0" Destination="ElevatorSystem.LightON_Panel0" />
+        <Connection Source="CTL.LightON_Panel1" Destination="ElevatorSystem.LightON_Panel1" />
+        <Connection Source="CTL.LightON_Panel2" Destination="ElevatorSystem.LightON_Panel2" />
+        <Connection Source="ElevatorSystem.door2Opened" Destination="CTL.DoorOpened2" dx1="49.0625" dx2="30" dy="90" />
+        <Connection Source="ElevatorSystem.door1Opened" Destination="CTL.DoorOpened1" dx1="79.0625" dx2="60" dy="200">
+          <AvoidsNodes>false</AvoidsNodes>
+        </Connection>
+        <Connection Source="ElevatorSystem.door0Opened" Destination="CTL.DoorOpened0" dx1="99.0625" dx2="100" dy="280">
+          <AvoidsNodes>false</AvoidsNodes>
+        </Connection>
+        <Connection Source="ElevatorSystem.door2Closed" Destination="CTL.DoorClosed2" dx1="119.0625" dx2="120" dy="360">
+          <AvoidsNodes>false</AvoidsNodes>
+        </Connection>
+        <Connection Source="ElevatorSystem.door1Closed" Destination="CTL.DoorClosed1" dx1="139.0625" dx2="140" dy="460">
+          <AvoidsNodes>false</AvoidsNodes>
+        </Connection>
+        <Connection Source="ElevatorSystem.door0Closed" Destination="CTL.DoorClosed0" dx1="159.0625" dx2="160" dy="540">
+          <AvoidsNodes>false</AvoidsNodes>
+        </Connection>
+        <Connection Source="ElevatorSystem.requestFloor2" Destination="CTL.ButtonFor2" dx1="299.0625" dx2="320" dy="-1220">
+          <AvoidsNodes>false</AvoidsNodes>
+        </Connection>
+        <Connection Source="ElevatorSystem.requestFloor1" Destination="CTL.ButtonFor1" dx1="259.0625" dx2="280" dy="-1120">
+          <AvoidsNodes>false</AvoidsNodes>
+        </Connection>
+        <Connection Source="ElevatorSystem.requestFloor0" Destination="CTL.ButtonFor0" dx1="239.0625" dx2="240" dy="-1040">
+          <AvoidsNodes>false</AvoidsNodes>
+        </Connection>
+        <Connection Source="ElevatorSystem.elevatorAtFloor0" Destination="CTL.OnFloor0" dx1="119.0625" dx2="80" dy="-480">
+          <AvoidsNodes>false</AvoidsNodes>
+        </Connection>
+        <Connection Source="ElevatorSystem.elevatorAtFloor1" Destination="CTL.OnFloor1" dx1="139.0625" dx2="100" dy="-580">
+          <AvoidsNodes>false</AvoidsNodes>
+        </Connection>
+        <Connection Source="ElevatorSystem.elevatorAtFloor2" Destination="CTL.OnFloor2" dx1="159.0625" dx2="120" dy="-680">
+          <AvoidsNodes>false</AvoidsNodes>
+        </Connection>
+        <Connection Source="ElevatorSystem.buttonFloor0" Destination="CTL.ButtonOn0" dx1="179.0625" dx2="160" dy="-760">
+          <AvoidsNodes>false</AvoidsNodes>
+        </Connection>
+        <Connection Source="ElevatorSystem.buttonFloor1" Destination="CTL.ButtonOn1" dx1="199.0625" dx2="200" dy="-840">
+          <AvoidsNodes>false</AvoidsNodes>
+        </Connection>
+        <Connection Source="ElevatorSystem.buttonFloor2" Destination="CTL.ButtonOn2" dx1="219.0625" dx2="220" dy="-940">
+          <AvoidsNodes>false</AvoidsNodes>
+        </Connection>
+        <Connection Source="CTL.liftUp" Destination="ElevatorSystem.motorUp" />
+        <Connection Source="CTL.liftDown" Destination="ElevatorSystem.motorDown" />
+        <Connection Source="CTL.door0" Destination="ElevatorSystem.door0" />
+        <Connection Source="CTL.door1" Destination="ElevatorSystem.door1" />
+        <Connection Source="CTL.door2" Destination="ElevatorSystem.door2" />
+      </DataConnections>
+    </SubAppNetwork>
+  </Application>
+  <Device ID="ffce78e9-25c1-473e-9667-c6dcc3f3bf60" Name="DEV0" Type="Soft_dPAC" x="534.6564" y="459.8542" Namespace="SE.DPAC">
+    <Resource ID="AFC605D93B0DAF48" Name="RES0" Type="EMB_RES_ECO" Namespace="Runtime.Management">
+      <FBNetwork>
+        <FB ID="E555448CAC859975" Name="ElevatorSystem" Type="Model" x="2220" y="500" Namespace="Main" />
+        <FB ID="73DE808AE08E190E" Name="APP1_CTL_DLY" Type="E_DELAY" x="5940" y="780" Namespace="IEC61499.Standard">
+          <Parameter Name="DT" Value="T#3000ms" />
+        </FB>
+        <FB ID="2F7A864F79E26846" Name="APP1_CTL_Motor" Type="CabinControl" x="3180" y="140" Namespace="Main" />
+        <FB ID="F5A36E29586595D3" Name="APP1_CTL_Doors" Type="DoorControl" x="4480" y="720" Namespace="Main" />
+        <FB ID="9CCC5C8104A90D9C" Name="APP1_CTL_MRG" Type="E_MERGE" x="5660" y="180" Namespace="IEC61499.Standard" />
+        <FB ID="B9BF3B967D48DAC3" Name="APP1_CTL_BTNs" Type="Btn_lock" x="780" y="140" Namespace="Main" />
+        <EventConnections>
+          <Connection Source="START.COLD" Destination="ElevatorSystem.INIT">
+            <Points>
+              <Points>
+                <X>145.348953</X>
+                <Y>35</Y>
+              </Points>
+              <Points>
+                <X>157.5</X>
+                <Y>35</Y>
+              </Points>
+              <Points>
+                <X>157.5</X>
+                <Y>17.5</Y>
+              </Points>
+              <Points>
+                <X>302.5</X>
+                <Y>17.5</Y>
+              </Points>
+              <Points>
+                <X>302.5</X>
+                <Y>135</Y>
+              </Points>
+              <Points>
+                <X>550</X>
+                <Y>135</Y>
+              </Points>
+            </Points>
+          </Connection>
+          <Connection Source="APP1_CTL_MRG.EO" Destination="ElevatorSystem.REQ" dx1="40" dx2="70" dy="1488" />
+          <Connection Source="ElevatorSystem.CNF" Destination="APP1_CTL_BTNs.REQ" dx1="40" dx2="40" dy="-528.2916" />
+          <Connection Source="ElevatorSystem.INITO" Destination="APP1_CTL_BTNs.INIT" dx1="50" dx2="60" dy="-468.2917" />
+          <Connection Source="APP1_CTL_Doors.T1" Destination="APP1_CTL_DLY.START" dx1="90" />
+          <Connection Source="APP1_CTL_DLY.EO" Destination="APP1_CTL_Doors.T1exp" dx1="48.5" dx2="90" dy="-170" />
+          <Connection Source="APP1_CTL_Motor.CNF" Destination="APP1_CTL_Doors.REQ" dx1="46.66675">
+            <AvoidsNodes>false</AvoidsNodes>
+          </Connection>
+          <Connection Source="APP1_CTL_Motor.INITO" Destination="APP1_CTL_Doors.INIT" dx1="66.66675">
+            <AvoidsNodes>false</AvoidsNodes>
+          </Connection>
+          <Connection Source="APP1_CTL_Motor.CNF" Destination="APP1_CTL_MRG.EI1" dx1="993.3333" />
+          <Connection Source="APP1_CTL_Doors.CNF" Destination="APP1_CTL_MRG.EI2" dx1="74.5625" />
+          <Connection Source="APP1_CTL_BTNs.INITO" Destination="APP1_CTL_Motor.INIT" />
+          <Connection Source="APP1_CTL_BTNs.CNF" Destination="APP1_CTL_Motor.REQ" />
+          <Connection Source="APP1_CTL_Motor.RST" Destination="APP1_CTL_BTNs.RESET" dx1="46.6665" dx2="90" dy="-230" />
+        </EventConnections>
+        <DataConnections>
+          <Connection Source="APP1_CTL_BTNs.L1" Destination="ElevatorSystem.LightON_Button0" dx1="486.9896" />
+          <Connection Source="APP1_CTL_BTNs.L2" Destination="ElevatorSystem.LightON_Button1" dx1="476.9896" />
+          <Connection Source="APP1_CTL_BTNs.L3" Destination="ElevatorSystem.LightON_Button2" dx1="466.9896" />
+          <Connection Source="APP1_CTL_BTNs.L4" Destination="ElevatorSystem.LightON_Panel0" dx1="456.9896" />
+          <Connection Source="APP1_CTL_BTNs.L5" Destination="ElevatorSystem.LightON_Panel1" dx1="446.9896" />
+          <Connection Source="APP1_CTL_BTNs.L6" Destination="ElevatorSystem.LightON_Panel2" dx1="436.9896" />
+          <Connection Source="ElevatorSystem.door2Opened" Destination="APP1_CTL_Doors.DoorOpened2" dx1="754.5313" />
+          <Connection Source="ElevatorSystem.door1Opened" Destination="APP1_CTL_Doors.DoorOpened1" dx1="744.5313" />
+          <Connection Source="ElevatorSystem.door0Opened" Destination="APP1_CTL_Doors.DoorOpened0" dx1="734.5313" />
+          <Connection Source="ElevatorSystem.door2Closed" Destination="APP1_CTL_Doors.DoorClosed2" dx1="724.5313" />
+          <Connection Source="ElevatorSystem.door1Closed" Destination="APP1_CTL_Doors.DoorClosed1" dx1="714.5313" />
+          <Connection Source="ElevatorSystem.door0Closed" Destination="APP1_CTL_Doors.DoorClosed0" dx1="704.5313" />
+          <Connection Source="ElevatorSystem.requestFloor2" Destination="APP1_CTL_BTNs.B6" dx1="90" dx2="40" dy="-1208.292" />
+          <Connection Source="ElevatorSystem.requestFloor1" Destination="APP1_CTL_BTNs.B5" dx1="90" dx2="60" dy="-1148.292" />
+          <Connection Source="ElevatorSystem.requestFloor0" Destination="APP1_CTL_BTNs.B4" dx1="90" dx2="80" dy="-1088.292" />
+          <Connection Source="ElevatorSystem.elevatorAtFloor0" Destination="APP1_CTL_Motor.OnFloor0" dx1="104.5313" />
+          <Connection Source="ElevatorSystem.elevatorAtFloor1" Destination="APP1_CTL_Motor.OnFloor1" dx1="114.5313" />
+          <Connection Source="ElevatorSystem.elevatorAtFloor2" Destination="APP1_CTL_Motor.OnFloor2" dx1="130" dx2="40" dy="-150" />
+          <Connection Source="ElevatorSystem.buttonFloor0" Destination="APP1_CTL_BTNs.B1" dx1="150" dx2="100" dy="-908.2916" />
+          <Connection Source="ElevatorSystem.buttonFloor1" Destination="APP1_CTL_BTNs.B2" dx1="170" dx2="100" dy="-968.2916" />
+          <Connection Source="ElevatorSystem.buttonFloor2" Destination="APP1_CTL_BTNs.B3" dx1="190" dx2="100" dy="-1028.292" />
+          <Connection Source="APP1_CTL_Motor.liftUp" Destination="ElevatorSystem.motorUp" dx1="40" dx2="90" dy="1208" />
+          <Connection Source="APP1_CTL_Motor.liftDown" Destination="ElevatorSystem.motorDown" dx1="40" dx2="110" dy="1148" />
+          <Connection Source="APP1_CTL_Doors.door0" Destination="ElevatorSystem.door0" dx1="90" dx2="160" dy="-648.2916" />
+          <Connection Source="APP1_CTL_Doors.door1" Destination="ElevatorSystem.door1" dx1="110" dx2="160" dy="-708.2916" />
+          <Connection Source="APP1_CTL_Doors.door2" Destination="ElevatorSystem.door2" dx1="130" dx2="160" dy="-768.2916" />
+          <Connection Source="APP1_CTL_Doors.allClosed" Destination="APP1_CTL_Motor.allClosed" dx1="55.7085" dx2="120" dy="760">
+            <AvoidsNodes>false</AvoidsNodes>
+          </Connection>
+          <Connection Source="APP1_CTL_Motor.stoppd" Destination="APP1_CTL_Doors.Static" dx1="216.6665">
+            <AvoidsNodes>false</AvoidsNodes>
+          </Connection>
+          <Connection Source="APP1_CTL_Motor.y" Destination="APP1_CTL_Doors.floor" dx1="46.6665" />
+          <Connection Source="APP1_CTL_BTNs.L1" Destination="APP1_CTL_Motor.ButtonOn0" />
+          <Connection Source="APP1_CTL_BTNs.L2" Destination="APP1_CTL_Motor.ButtonOn1" />
+          <Connection Source="APP1_CTL_BTNs.L3" Destination="APP1_CTL_Motor.ButtonOn2" />
+          <Connection Source="APP1_CTL_BTNs.L4" Destination="APP1_CTL_Motor.ButtonFor0" dx1="80" />
+          <Connection Source="APP1_CTL_BTNs.L5" Destination="APP1_CTL_Motor.ButtonFor1" dx1="60" />
+          <Connection Source="APP1_CTL_BTNs.L6" Destination="APP1_CTL_Motor.ButtonFor2" dx1="40" />
+          <Connection Source="APP1_CTL_BTNs.L6" Destination="APP1_CTL_Doors.ButtonFor2" dx1="40" />
+          <Connection Source="APP1_CTL_BTNs.L5" Destination="APP1_CTL_Doors.ButtonFor1" dx1="60" />
+          <Connection Source="APP1_CTL_BTNs.L4" Destination="APP1_CTL_Doors.ButtonFor0" dx1="80" />
+          <Connection Source="APP1_CTL_BTNs.L3" Destination="APP1_CTL_Doors.ButtonAt2" dx1="100" />
+          <Connection Source="APP1_CTL_BTNs.L2" Destination="APP1_CTL_Doors.ButtonAt1" dx1="120" />
+          <Connection Source="APP1_CTL_BTNs.L1" Destination="APP1_CTL_Doors.ButtonAt0" dx1="140" />
+        </DataConnections>
+      </FBNetwork>
+    </Resource>
+    <FBNetwork />
+  </Device>
+  <Device ID="db8a111d-5757-4c12-909a-c7c60fe0051b" Name="DEV1" Type="Soft_dPAC" x="540.5885" y="1039.854" Namespace="SE.DPAC">
+    <Resource ID="25548E160CC27F2B" Name="RES0" Type="EMB_RES_ECO" Namespace="Runtime.Management">
+      <FBNetwork />
+    </Resource>
+    <FBNetwork />
+  </Device>
+  <Mapping From="APP1.ElevatorSystem" To="DEV0.RES0" />
+  <Mapping From="APP1.CTL.DLY" To="DEV0.RES0.APP1_CTL_DLY" />
+  <Mapping From="APP1.CTL.Motor" To="DEV0.RES0.APP1_CTL_Motor" />
+  <Mapping From="APP1.CTL.Doors" To="DEV0.RES0.APP1_CTL_Doors" />
+  <Mapping From="APP1.CTL.MRG" To="DEV0.RES0.APP1_CTL_MRG" />
+  <Mapping From="APP1.CTL.BTNs" To="DEV0.RES0.APP1_CTL_BTNs" />
+</System>

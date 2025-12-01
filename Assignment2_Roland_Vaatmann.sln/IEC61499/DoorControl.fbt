@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE FBType SYSTEM "../LibraryElement.dtd">
+<FBType GUID="2ec1b99f-d1c9-4c0a-8266-d8e5a4e63ee2" Name="DoorControl" Comment="Basic Function Block Type" Namespace="Main">
+  <Attribute Name="Configuration.FB.IDCounter" Value="0" />
+  <Identification Standard="61499-2" />
+  <VersionInfo Organization="nxtControl GmbH" Version="0.0" Author="Andrei" Date="6/17/2016" Remarks="Template" />
+  <InterfaceList>
+    <EventInputs>
+      <Event Name="INIT" Comment="Initialization Request">
+        <With Var="Static" />
+        <With Var="floor" />
+        <With Var="DoorClosed0" />
+        <With Var="DoorClosed1" />
+        <With Var="DoorClosed2" />
+        <With Var="DoorOpened0" />
+        <With Var="DoorOpened1" />
+        <With Var="DoorOpened2" />
+        <With Var="ButtonAt0" />
+        <With Var="ButtonAt1" />
+        <With Var="ButtonAt2" />
+        <With Var="ButtonFor0" />
+        <With Var="ButtonFor1" />
+        <With Var="ButtonFor2" />
+      </Event>
+      <Event Name="REQ" Comment="Normal Execution Request">
+        <With Var="Static" />
+        <With Var="floor" />
+        <With Var="DoorClosed0" />
+        <With Var="DoorClosed1" />
+        <With Var="DoorClosed2" />
+        <With Var="DoorOpened0" />
+        <With Var="DoorOpened1" />
+        <With Var="DoorOpened2" />
+        <With Var="ButtonAt0" />
+        <With Var="ButtonAt1" />
+        <With Var="ButtonAt2" />
+        <With Var="ButtonFor0" />
+        <With Var="ButtonFor1" />
+        <With Var="ButtonFor2" />
+      </Event>
+      <Event Name="T1exp" />
+    </EventInputs>
+    <EventOutputs>
+      <Event Name="INITO" Comment="Initialization Confirm">
+        <With Var="door0" />
+        <With Var="door1" />
+        <With Var="door2" />
+        <With Var="allClosed" />
+      </Event>
+      <Event Name="CNF" Comment="Execution Confirmation">
+        <With Var="door0" />
+        <With Var="door1" />
+        <With Var="door2" />
+        <With Var="allClosed" />
+        <With Var="state" />
+      </Event>
+      <Event Name="T1" />
+    </EventOutputs>
+    <InputVars>
+      <VarDeclaration Name="Static" Type="BOOL" />
+      <VarDeclaration Name="floor" Type="INT" />
+      <VarDeclaration Name="DoorClosed0" Type="BOOL" />
+      <VarDeclaration Name="DoorClosed1" Type="BOOL" />
+      <VarDeclaration Name="DoorClosed2" Type="BOOL" />
+      <VarDeclaration Name="DoorOpened0" Type="BOOL" />
+      <VarDeclaration Name="DoorOpened1" Type="BOOL" />
+      <VarDeclaration Name="DoorOpened2" Type="BOOL" />
+      <VarDeclaration Name="ButtonAt0" Type="BOOL" />
+      <VarDeclaration Name="ButtonAt1" Type="BOOL" />
+      <VarDeclaration Name="ButtonAt2" Type="BOOL" />
+      <VarDeclaration Name="ButtonFor0" Type="BOOL" />
+      <VarDeclaration Name="ButtonFor1" Type="BOOL" />
+      <VarDeclaration Name="ButtonFor2" Type="BOOL" />
+    </InputVars>
+    <OutputVars>
+      <VarDeclaration Name="door0" Type="BOOL" />
+      <VarDeclaration Name="door1" Type="BOOL" />
+      <VarDeclaration Name="door2" Type="BOOL" />
+      <VarDeclaration Name="allClosed" Type="BOOL" />
+      <VarDeclaration Name="state" Type="STRING" />
+    </OutputVars>
+  </InterfaceList>
+  <BasicFB>
+    <Attribute Name="FBType.Basic.Algorithm.Order" Value="INIT,Closedoors,Open0,Open1,Open2,closed" />
+    <InternalVars>
+      <VarDeclaration Name="doOpen0" Type="BOOL" />
+      <VarDeclaration Name="doOpen1" Type="BOOL" />
+      <VarDeclaration Name="doOpen2" Type="BOOL" />
+    </InternalVars>
+    <ECC>
+      <ECState Name="START" Comment="Initial State" x="959.7355" y="429.4117" />
+      <ECState Name="INIT" x="1434.447" y="358.4763">
+        <ECAction Algorithm="INIT" Output="INITO" />
+      </ECState>
+      <ECState Name="closed" x="1684" y="768.0001">
+        <ECAction Algorithm="closed" Output="CNF" />
+      </ECState>
+      <ECState Name="opening0" x="940" y="1392">
+        <ECAction Algorithm="Open0" Output="CNF" />
+      </ECState>
+      <ECState Name="opening1" x="1748" y="1400">
+        <ECAction Algorithm="Open1" Output="CNF" />
+      </ECState>
+      <ECState Name="opening2" x="2656" y="1388">
+        <ECAction Algorithm="Open2" Output="CNF" />
+      </ECState>
+      <ECState Name="open" x="1688" y="2084">
+        <ECAction Output="T1" />
+        <ECAction Output="CNF" />
+      </ECState>
+      <ECState Name="closing" x="3884" y="1516">
+        <ECAction Algorithm="Closedoors" Output="CNF" />
+      </ECState>
+      <ECTransition Source="START" Destination="INIT" Condition="INIT" x="1210.807" y="310.1351">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="293.3269,75.07034,314.8678,73.25665" />
+      </ECTransition>
+      <ECTransition Source="INIT" Destination="closed" Condition="1" x="1663.314" y="537.1198">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="413.7862,119.1883,426.9788,145.3168" />
+      </ECTransition>
+      <ECTransition Source="opening0" Destination="open" Condition="NOT DoorClosed0" x="1353.352" y="1675.112">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="311.7301,388.8677,366.3225,438.207" />
+      </ECTransition>
+      <ECTransition Source="opening1" Destination="open" Condition="NOT DoorClosed1" x="1798.861" y="1745.422">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="456.6447,412.4773,452.6104,460.804" />
+      </ECTransition>
+      <ECTransition Source="opening2" Destination="open" Condition="NOT DoorClosed2" x="2215.591" y="1800.186">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="590.2362,429.9978,520.2782,479.9828" />
+      </ECTransition>
+      <ECTransition Source="open" Destination="closing" Condition="T1exp" x="2786.164" y="1729.91">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="615.533,448.6711,779.5763,406.3098" />
+      </ECTransition>
+      <ECTransition Source="closed" Destination="closed" Condition="REQ" x="1684" y="950.0861" />
+      <ECTransition Source="closed" Destination="opening0" Condition="Static AND floor = 0 AND (ButtonFor0 OR ButtonAt0)" x="1370.38" y="1137.464">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="369.8805,267.5033,318.2501,310.8063" />
+      </ECTransition>
+      <ECTransition Source="closed" Destination="opening1" Condition="Static AND floor = 1 AND (ButtonFor1 OR ButtonAt1)" x="1796.379" y="1076.444">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="451.6465,246.4964,456.0991,290.4661" />
+      </ECTransition>
+      <ECTransition Source="closed" Destination="opening2" Condition="Static AND floor = 2 AND (ButtonFor2 OR ButtonAt2)" x="2218.945" y="1013.388">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="522.2617,226.9379,589.627,269.9076" />
+      </ECTransition>
+      <ECTransition Source="closing" Destination="closed" Condition="DoorClosed0 AND DoorClosed1 AND DoorClosed2" x="2903.862" y="1043.162">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="815.9275,281.696,652.9742,226.2919" />
+      </ECTransition>
+      <ECTransition Source="opening2" Destination="opening2" Condition="REQ" x="2656" y="1570.086" />
+      <ECTransition Source="opening1" Destination="opening1" Condition="REQ" x="1748" y="1582.086" />
+      <ECTransition Source="opening0" Destination="opening0" Condition="REQ" x="940" y="1574.086" />
+      <ECTransition Source="open" Destination="open" Condition="REQ" x="1688" y="2266.086" />
+      <ECTransition Source="closing" Destination="closing" Condition="REQ" x="3884" y="1698.086" />
+    </ECC>
+    <Algorithm Name="INIT" Comment="Initialization algorithm">
+      <ST Text="&#xD;&#xA;state := 'init';&#xD;&#xA;allClosed := TRUE;&#xD;&#xA;door0 := FALSE;&#xD;&#xA;door1 := FALSE;&#xD;&#xA;door2 := FALSE;" />
+    </Algorithm>
+    <Algorithm Name="Open0">
+      <ST Text="state := 'open0';&#xD;&#xA;allClosed := FALSE;&#xD;&#xA;door0 := TRUE;" />
+    </Algorithm>
+    <Algorithm Name="Closedoors">
+      <ST Text="state := 'Closedoors';&#xD;&#xA;door0 := FALSE;&#xD;&#xA;door1 := FALSE;&#xD;&#xA;door2 := FALSE;&#xD;&#xA;                     " />
+    </Algorithm>
+    <Algorithm Name="Open1">
+      <ST Text="state := 'open1';&#xD;&#xA;allClosed := FALSE;&#xD;&#xA;door1 := TRUE;" />
+    </Algorithm>
+    <Algorithm Name="Open2">
+      <ST Text="state := 'open2';&#xD;&#xA;allClosed := FALSE;&#xD;&#xA;door2 := TRUE;" />
+    </Algorithm>
+    <Algorithm Name="closed">
+      <ST Text="state := 'closed';&#xD;&#xA;allClosed := TRUE;" />
+    </Algorithm>
+  </BasicFB>
+</FBType>

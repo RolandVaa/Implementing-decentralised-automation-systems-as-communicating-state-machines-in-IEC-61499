@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE FBType SYSTEM "../LibraryElement.dtd">
+<FBType GUID="c6385d0e-8f67-4f55-830e-fc117bdf2623" Name="Btn_lock" Comment="Basic Function Block Type" Namespace="Main">
+  <Identification Standard="61499-2" />
+  <VersionInfo Organization="nxtControl GmBH" Version="0.0" Author="vv263" Date="7/27/2023" Remarks="Template" />
+  <InterfaceList>
+    <EventInputs>
+      <Event Name="INIT" Comment="Initialization Request">
+        <With Var="B1" />
+        <With Var="B2" />
+        <With Var="B3" />
+        <With Var="B4" />
+        <With Var="B5" />
+        <With Var="B6" />
+      </Event>
+      <Event Name="REQ" Comment="Normal Execution Request">
+        <With Var="B1" />
+        <With Var="B2" />
+        <With Var="B3" />
+        <With Var="B4" />
+        <With Var="B5" />
+        <With Var="B6" />
+      </Event>
+      <Event Name="RESET" />
+    </EventInputs>
+    <EventOutputs>
+      <Event Name="INITO" Comment="Initialization Confirm">
+        <With Var="L1" />
+        <With Var="L2" />
+        <With Var="L3" />
+        <With Var="L4" />
+        <With Var="L5" />
+        <With Var="L6" />
+      </Event>
+      <Event Name="CNF" Comment="Execution Confirmation">
+        <With Var="L1" />
+        <With Var="L2" />
+        <With Var="L3" />
+        <With Var="L4" />
+        <With Var="L5" />
+        <With Var="L6" />
+      </Event>
+    </EventOutputs>
+    <InputVars>
+      <VarDeclaration Name="B1" Type="BOOL" Comment="Input event qualifier" />
+      <VarDeclaration Name="B2" Type="BOOL" />
+      <VarDeclaration Name="B3" Type="BOOL" />
+      <VarDeclaration Name="B4" Type="BOOL" />
+      <VarDeclaration Name="B5" Type="BOOL" />
+      <VarDeclaration Name="B6" Type="BOOL" />
+    </InputVars>
+    <OutputVars>
+      <VarDeclaration Name="L1" Type="BOOL" Comment="Output event qualifier" />
+      <VarDeclaration Name="L2" Type="BOOL" />
+      <VarDeclaration Name="L3" Type="BOOL" />
+      <VarDeclaration Name="L4" Type="BOOL" />
+      <VarDeclaration Name="L5" Type="BOOL" />
+      <VarDeclaration Name="L6" Type="BOOL" />
+    </OutputVars>
+  </InterfaceList>
+  <BasicFB>
+    <Attribute Name="FBType.Basic.Algorithm.Order" Value="INIT,REQ,Light1,Light2,Light3,Light4,Light5,Light6" />
+    <InternalVars>
+      <VarDeclaration Name="NumOn" Type="INT" />
+      <VarDeclaration Name="NumLitOn" Type="INT" />
+    </InternalVars>
+    <ECC>
+      <ECState Name="START" Comment="Initial State" x="552.9412" y="429.4117" />
+      <ECState Name="INIT" Comment="Initialization" x="923.5294" y="141.1765">
+        <ECAction Algorithm="INIT" Output="INITO" />
+      </ECState>
+      <ECState Name="REQ" Comment="Normal execution" x="154.9803" y="821.1635">
+        <ECAction Algorithm="REQ" Output="CNF" />
+      </ECState>
+      <ECState Name="RESET" x="3814.667" y="281.9999">
+        <ECAction Algorithm="INIT" />
+      </ECState>
+      <ECState Name="Button1" x="6407.223" y="638.0001">
+        <ECAction Algorithm="Light1" Output="CNF" />
+      </ECState>
+      <ECState Name="Button2" x="6094.667" y="1249.222">
+        <ECAction Algorithm="Light2" Output="CNF" />
+      </ECState>
+      <ECState Name="Button3" x="5672.333" y="1658.556">
+        <ECAction Algorithm="Light3" Output="CNF" />
+      </ECState>
+      <ECState Name="Button4" x="5199.223" y="2005.667">
+        <ECAction Algorithm="Light4" Output="CNF" />
+      </ECState>
+      <ECState Name="Button5" x="4408.667" y="2493.556">
+        <ECAction Algorithm="Light5" Output="CNF" />
+      </ECState>
+      <ECState Name="Button6" x="3283" y="2807.889">
+        <ECAction Algorithm="Light6" Output="CNF" />
+      </ECState>
+      <ECTransition Source="START" Destination="INIT" Condition="INIT" x="731.1476" y="204.8375" />
+      <ECTransition Source="INIT" Destination="START" Condition="1" x="797.5924" y="348.3232" />
+      <ECTransition Source="START" Destination="REQ" Condition="REQ" x="457.3567" y="582.0398">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="132.3832,128.2644,108.6922,155.5475" />
+      </ECTransition>
+      <ECTransition Source="REQ" Destination="START" Condition="1" x="276.6657" y="571.7739">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="55.63077,150.459,79.28246,127.3287" />
+      </ECTransition>
+      <ECTransition Source="START" Destination="RESET" Condition="RESET" x="2076.908" y="305.2683">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="403.0301,78.09873,617.7328,67.44092" />
+      </ECTransition>
+      <ECTransition Source="RESET" Destination="START" Condition="1" x="2323.806" y="406.7142">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="709.2206,99.58701,476.1407,110.8906" />
+      </ECTransition>
+      <ECTransition Source="Button2" Destination="RESET" Condition="B1 OR B3 OR B4 OR B5 OR B6 OR RESET" x="4814.437" y="671.0222">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="1280.812,201.1828,1101.629,119.3132" />
+      </ECTransition>
+      <ECTransition Source="Button1" Destination="RESET" Condition="B2 OR B3 OR B4 OR B5 OR B6 OR RESET" x="4793.531" y="461.4639">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="1266.04,128.5694,1078.075,100.8178" />
+      </ECTransition>
+      <ECTransition Source="Button3" Destination="RESET" Condition="B1 OR B2 OR B4 OR B5 OR B6 OR RESET" x="4769.271" y="1150.91">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="1265.671,358.4893,1130.071,246.8341" />
+      </ECTransition>
+      <ECTransition Source="Button4" Destination="RESET" Condition="B1 OR B2 OR B3 OR B5 OR B6 OR RESET" x="4405.803" y="1076.595">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="1147.707,331.1923,1039.255,195.8988" />
+      </ECTransition>
+      <ECTransition Source="Button5" Destination="RESET" Condition="B1 OR B2 OR B3 OR B4 OR B6 OR RESET" x="4093.789" y="1754.179">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="1043.445,558.277,1003.688,379.8796" />
+      </ECTransition>
+      <ECTransition Source="Button6" Destination="RESET" Condition="B1 OR B2 OR B3 OR B4 OR B5 OR RESET" x="3554.564" y="1434.766">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="868.0203,450.4105,910.5292,248.6092" />
+      </ECTransition>
+      <ECTransition Source="Button1" Destination="Button1" Condition="REQ" x="6407.223" y="820.0863" />
+      <ECTransition Source="Button2" Destination="Button2" Condition="REQ" x="6094.667" y="1431.308" />
+      <ECTransition Source="Button3" Destination="Button3" Condition="REQ" x="5672.333" y="1840.642" />
+      <ECTransition Source="Button4" Destination="Button4" Condition="REQ" x="5199.222" y="2187.753" />
+      <ECTransition Source="Button5" Destination="Button5" Condition="REQ" x="4408.667" y="2675.642" />
+      <ECTransition Source="Button6" Destination="Button6" Condition="REQ" x="3283" y="2989.975" />
+      <ECTransition Source="START" Destination="Button1" Condition="B1 = TRUE" x="3469.772" y="466.4109">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="633.7871,103.2395,1099.757,119.7507" />
+      </ECTransition>
+      <ECTransition Source="START" Destination="Button2" Condition="B2 = TRUE" x="3303.802" y="764.5881">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="607.1263,153.4841,1041.818,217.4876" />
+      </ECTransition>
+      <ECTransition Source="START" Destination="Button3" Condition="B3 = TRUE" x="3099.631" y="964.95">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="571.1528,186.7885,976.8714,283.8548" />
+      </ECTransition>
+      <ECTransition Source="START" Destination="Button4" Condition="B4 = TRUE" x="2887.066" y="1140.569">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="539.6242,217.4287,905.6512,341.4252" />
+      </ECTransition>
+      <ECTransition Source="START" Destination="Button5" Condition="B5 = TRUE" x="2527.497" y="1398.689">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="482.037,262.7946,786.8135,426.084" />
+      </ECTransition>
+      <ECTransition Source="START" Destination="Button6" Condition="B6 = TRUE" x="1975.33" y="1566.442">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="389.0941,292.4936,606.4559,482.026" />
+      </ECTransition>
+    </ECC>
+    <Algorithm Name="INIT" Comment="Initialization algorithm">
+      <ST Text="L1:=FALSE;&#xD;&#xA;L2:=FALSE;&#xD;&#xA;L3:=FALSE;&#xD;&#xA;L4:=FALSE;&#xD;&#xA;L5:=FALSE;&#xD;&#xA;L6:=FALSE;" />
+    </Algorithm>
+    <Algorithm Name="REQ" Comment="Normally executed algorithm">
+      <ST Text="&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;&#xD;&#xA;;" />
+    </Algorithm>
+    <Algorithm Name="Light1">
+      <ST Text="L1 :=TRUE;" />
+    </Algorithm>
+    <Algorithm Name="Light2">
+      <ST Text="L2 :=TRUE;" />
+    </Algorithm>
+    <Algorithm Name="Light3">
+      <ST Text="L3 :=TRUE;" />
+    </Algorithm>
+    <Algorithm Name="Light4">
+      <ST Text="L4 :=TRUE;" />
+    </Algorithm>
+    <Algorithm Name="Light5">
+      <ST Text="L5 :=TRUE;" />
+    </Algorithm>
+    <Algorithm Name="Light6">
+      <ST Text="L6 :=TRUE;" />
+    </Algorithm>
+  </BasicFB>
+</FBType>

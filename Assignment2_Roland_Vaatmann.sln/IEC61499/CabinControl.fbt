@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE FBType SYSTEM "../LibraryElement.dtd">
+<FBType GUID="70606c63-882d-444a-b13b-d04571a2485c" Name="CabinControl" Comment="Basic Function Block Type" Namespace="Main">
+  <Attribute Name="Configuration.FB.IDCounter" Value="0" />
+  <Identification Standard="61499-2" />
+  <VersionInfo Organization="nxtControl GmbH" Version="0.0" Author="Andrei" Date="6/17/2016" Remarks="Template" />
+  <InterfaceList>
+    <EventInputs>
+      <Event Name="INIT" Comment="Initialization Request">
+        <With Var="OnFloor0" />
+        <With Var="OnFloor1" />
+        <With Var="OnFloor2" />
+        <With Var="ButtonOn0" />
+        <With Var="ButtonOn1" />
+        <With Var="ButtonOn2" />
+        <With Var="ButtonFor0" />
+        <With Var="ButtonFor1" />
+        <With Var="ButtonFor2" />
+        <With Var="allClosed" />
+      </Event>
+      <Event Name="REQ" Comment="Normal Execution Request">
+        <With Var="OnFloor0" />
+        <With Var="OnFloor1" />
+        <With Var="OnFloor2" />
+        <With Var="ButtonOn0" />
+        <With Var="ButtonOn1" />
+        <With Var="ButtonOn2" />
+        <With Var="ButtonFor0" />
+        <With Var="ButtonFor1" />
+        <With Var="ButtonFor2" />
+        <With Var="allClosed" />
+      </Event>
+    </EventInputs>
+    <EventOutputs>
+      <Event Name="INITO" Comment="Initialization Confirm">
+        <With Var="liftUp" />
+        <With Var="liftDown" />
+        <With Var="stoppd" />
+      </Event>
+      <Event Name="CNF" Comment="Execution Confirmation">
+        <With Var="liftUp" />
+        <With Var="liftDown" />
+        <With Var="stoppd" />
+        <With Var="y" />
+        <With Var="x" />
+        <With Var="doStop" />
+        <With Var="state" />
+      </Event>
+      <Event Name="RST" />
+    </EventOutputs>
+    <InputVars>
+      <VarDeclaration Name="OnFloor0" Type="BOOL" Comment="Input event qualifier" />
+      <VarDeclaration Name="OnFloor1" Type="BOOL" />
+      <VarDeclaration Name="OnFloor2" Type="BOOL" />
+      <VarDeclaration Name="ButtonOn0" Type="BOOL" />
+      <VarDeclaration Name="ButtonOn1" Type="BOOL" />
+      <VarDeclaration Name="ButtonOn2" Type="BOOL" />
+      <VarDeclaration Name="ButtonFor0" Type="BOOL" />
+      <VarDeclaration Name="ButtonFor1" Type="BOOL" />
+      <VarDeclaration Name="ButtonFor2" Type="BOOL" />
+      <VarDeclaration Name="allClosed" Type="BOOL" />
+    </InputVars>
+    <OutputVars>
+      <VarDeclaration Name="liftUp" Type="BOOL" />
+      <VarDeclaration Name="liftDown" Type="BOOL" Comment="Output event qualifier" />
+      <VarDeclaration Name="stoppd" Type="BOOL" />
+      <VarDeclaration Name="y" Type="INT" />
+      <VarDeclaration Name="x" Type="INT" />
+      <VarDeclaration Name="doStop" Type="BOOL" />
+      <VarDeclaration Name="state" Type="STRING" />
+    </OutputVars>
+  </InterfaceList>
+  <BasicFB>
+    <Attribute Name="FBType.Basic.Algorithm.Order" Value="INIT,REQ,Stop,UP,DOWN" />
+    <ECC>
+      <ECState Name="START" Comment="Initial State" x="847.1638" y="225.4117" />
+      <ECState Name="INIT" x="1432" y="83.99998">
+        <ECAction Algorithm="INIT" Output="INITO" />
+      </ECState>
+      <ECState Name="Stopping" x="1903.333" y="1500.182">
+        <ECAction Algorithm="Stop" Output="CNF" />
+        <ECAction Output="RST" />
+      </ECState>
+      <ECState Name="UP" x="3110" y="926.8488">
+        <ECAction Algorithm="UP" Output="CNF" />
+      </ECState>
+      <ECState Name="DOWN" x="536.6666" y="986.8491">
+        <ECAction Algorithm="DOWN" Output="CNF" />
+      </ECState>
+      <ECTransition Source="START" Destination="INIT" Condition="INIT" x="1095.579" y="88.94978">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="256.3329,23.18624,285.9798,15.28826" />
+      </ECTransition>
+      <ECTransition Source="INIT" Destination="Stopping" Condition="1" x="1734.249" y="765.9421">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="419.9635,134.6282,456.5273,243.9847" />
+      </ECTransition>
+      <ECTransition Source="Stopping" Destination="DOWN" Condition="((OnFloor2 AND (ButtonOn0 OR ButtonFor0 OR ButtonOn1 OR ButtonFor1)) OR (OnFloor1 AND (ButtonOn0 OR ButtonFor0))) AND allClosed" x="711.8202" y="1485.28">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="184.4811,405.3064,100.1972,372.0032" />
+      </ECTransition>
+      <ECTransition Source="DOWN" Destination="Stopping" Condition="(OnFloor1 AND (ButtonOn1 OR ButtonFor1)) OR (OnFloor0 AND (ButtonOn0 OR ButtonFor0)) OR ((OnFloor1 AND x = 1) OR (OnFloor0 AND x = 0))" x="1345.905" y="909.9064">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="296.2586,185.7841,389.5909,221.8763" />
+      </ECTransition>
+      <ECTransition Source="Stopping" Destination="UP" Condition="((OnFloor0 AND (ButtonOn1 OR ButtonFor1 OR ButtonOn2 OR ButtonFor2)) OR (OnFloor1 AND (ButtonOn2 OR ButtonFor2))) AND allClosed" x="3004.691" y="1220.797">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="743.5897,324.7659,825.5393,284.8046" />
+      </ECTransition>
+      <ECTransition Source="UP" Destination="Stopping" Condition="(OnFloor1 AND (ButtonOn1 OR ButtonFor1)) OR (OnFloor2 AND (ButtonOn2 OR ButtonFor2)) OR ((OnFloor1 AND x = 1) OR (OnFloor2 AND x = 2))" x="2466.174" y="1163.302">
+        <Attribute Name="Configuration.Transaction.BezierPoints" Value="625.8635,232.4613,594.7758,343.9956" />
+      </ECTransition>
+      <ECTransition Source="Stopping" Destination="Stopping" Condition="REQ" x="1903.333" y="1682.268" />
+      <ECTransition Source="DOWN" Destination="DOWN" Condition="REQ" x="536.6666" y="1168.935" />
+      <ECTransition Source="UP" Destination="UP" Condition="REQ" x="3110" y="1108.935" />
+    </ECC>
+    <Algorithm Name="INIT" Comment="Initialization algorithm">
+      <ST Text=";&#xD;&#xA;state := 'INIT';&#xD;&#xA;IF (ButtonFor0 OR ButtonOn0) THEN&#xD;&#xA;	x := 0;&#xD;&#xA;ELSIF(ButtonFor1 OR ButtonOn1) THEN&#xD;&#xA;	x := 1;&#xD;&#xA;ELSIF(ButtonFor2 OR ButtonOn2) THEN&#xD;&#xA;	x := 2;&#xD;&#xA;ELSE x:= -2;&#xD;&#xA;END_IF;&#xD;&#xA;	&#xD;&#xA;IF OnFloor0 = TRUE THEN&#xD;&#xA;	y:= 0;&#xD;&#xA;ELSIF OnFloor1 = TRUE THEN&#xD;&#xA;	y:= 1;&#xD;&#xA;ELSIF OnFloor2 = TRUE THEN&#xD;&#xA;	y:= 2;&#xD;&#xA;ELSE&#xD;&#xA;	y:= -2;&#xD;&#xA;END_IF;&#xD;&#xA;stoppd := TRUE;" />
+    </Algorithm>
+    <Algorithm Name="REQ" Comment="Normally executed algorithm">
+      <ST Text="state := 'REQ';&#xD;&#xA;IF (ButtonFor0 OR ButtonOn0) THEN&#xD;&#xA;	x := 0;&#xD;&#xA;ELSIF(ButtonFor1 OR ButtonOn1) THEN&#xD;&#xA;	x := 1;&#xD;&#xA;ELSIF(ButtonFor0 OR ButtonOn0) THEN&#xD;&#xA;	x := 2;&#xD;&#xA;ELSE x:= -2;&#xD;&#xA;END_IF;&#xD;&#xA;	&#xD;&#xA;IF OnFloor0 THEN&#xD;&#xA;	y:= 0;&#xD;&#xA;ELSIF OnFloor1 THEN&#xD;&#xA;	y:= 1;&#xD;&#xA;ELSIF OnFloor2 THEN&#xD;&#xA;	y:= 2;&#xD;&#xA;ELSE&#xD;&#xA;	y:= -2;&#xD;&#xA;END_IF;" />
+    </Algorithm>
+    <Algorithm Name="Stop">
+      <ST Text="IF (ButtonFor0 OR ButtonOn0) THEN&#xD;&#xA;	x := 0;&#xD;&#xA;ELSIF(ButtonFor1 OR ButtonOn1) THEN&#xD;&#xA;	x := 1;&#xD;&#xA;ELSIF(ButtonFor0 OR ButtonOn0) THEN&#xD;&#xA;	x := 2;&#xD;&#xA;ELSE x:= -2;&#xD;&#xA;END_IF;&#xD;&#xA;	&#xD;&#xA;IF OnFloor0 THEN&#xD;&#xA;	y:= 0;&#xD;&#xA;ELSIF OnFloor1 THEN&#xD;&#xA;	y:= 1;&#xD;&#xA;ELSIF OnFloor2 THEN&#xD;&#xA;	y:= 2;&#xD;&#xA;ELSE&#xD;&#xA;	y:= -2;&#xD;&#xA;END_IF;&#xD;&#xA;state := 'Stop';&#xD;&#xA;stoppd := TRUE;&#xD;&#xA;liftDown := FALSE;&#xD;&#xA;liftUp := FALSE;" />
+    </Algorithm>
+    <Algorithm Name="UP">
+      <ST Text="IF (ButtonFor0 OR ButtonOn0) THEN&#xD;&#xA;	x := 0;&#xD;&#xA;ELSIF(ButtonFor1 OR ButtonOn1) THEN&#xD;&#xA;	x := 1;&#xD;&#xA;ELSIF(ButtonFor0 OR ButtonOn0) THEN&#xD;&#xA;	x := 2;&#xD;&#xA;ELSE x:= -2;&#xD;&#xA;END_IF;&#xD;&#xA;	&#xD;&#xA;stoppd := FALSE;&#xD;&#xA;liftUp := TRUE;&#xD;&#xA;liftDown := FALSE;" />
+    </Algorithm>
+    <Algorithm Name="DOWN">
+      <ST Text="IF (ButtonFor0 OR ButtonOn0) THEN&#xD;&#xA;	x := 0;&#xD;&#xA;ELSIF(ButtonFor1 OR ButtonOn1) THEN&#xD;&#xA;	x := 1;&#xD;&#xA;ELSIF(ButtonFor0 OR ButtonOn0) THEN&#xD;&#xA;	x := 2;&#xD;&#xA;ELSE x:= -2;&#xD;&#xA;END_IF;&#xD;&#xA;	&#xD;&#xA;state := 'Down';&#xD;&#xA;stoppd := FALSE;&#xD;&#xA;liftDown := TRUE;&#xD;&#xA;liftUp := FALSE;" />
+    </Algorithm>
+  </BasicFB>
+</FBType>

@@ -1,0 +1,368 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<baseline xmlns:xsd="http://www.nxtControl.com/Snapshot" xmlns="http://tempuri.org/XMLSchema1.xsd">
+  <snapshot guid="{0D23689C-F219-4CF8-8EA6-F1EA4FA542CA}" compiler="Default" created="2023-11-29T02:20:19" base="{00000000-0000-0000-0000-000000000000}">
+    <DeployInformation Type="Working">
+      <FileGroup Name="FileList" xmlns="http://tempuri.org/DeploySnapshot.xsd">
+        <FileItem Name="Main#Btn_lock.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:38</Modified>
+          <Hash>10437C62790440756</Hash>
+        </FileItem>
+        <FileItem Name="Main#CabinControl.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:38</Modified>
+          <Hash>199708C27ECE60ED9</Hash>
+        </FileItem>
+        <FileItem Name="Main#ChangeDetect_B.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:38</Modified>
+          <Hash>18706FCEDA86D4B32</Hash>
+        </FileItem>
+        <FileItem Name="Main#ChangeDetect_Int.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:39</Modified>
+          <Hash>1256D3CDE0DA6B2B8</Hash>
+        </FileItem>
+        <FileItem Name="Main#ChangeDetect_R.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:39</Modified>
+          <Hash>23880BEC4A86E0D0F</Hash>
+        </FileItem>
+        <FileItem Name="Main#DoorControl.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:39</Modified>
+          <Hash>74182C5B1B6FC7C7</Hash>
+        </FileItem>
+        <FileItem Name="Main#AND_88A3DD8EC65DD11C.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:39</Modified>
+          <Hash>88A3DD8EC65DD11C</Hash>
+        </FileItem>
+        <FileItem Name="Main#ResetDetect.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:39</Modified>
+          <Hash>63968595019FC175</Hash>
+        </FileItem>
+        <FileItem Name="Main#Lift_HMI.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:39</Modified>
+          <Hash>224FD5A4B46DEB24</Hash>
+        </FileItem>
+        <FileItem Name="Main#LiftMove.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:39</Modified>
+          <Hash>174AB2240361DE7E8</Hash>
+        </FileItem>
+        <FileItem Name="Main#integEC.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:40</Modified>
+          <Hash>1880B60C99BC0DF79</Hash>
+        </FileItem>
+        <FileItem Name="Main#Lift.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:40</Modified>
+          <Hash>171C2499138BB7CA3</Hash>
+        </FileItem>
+        <FileItem Name="Main#FloorIndicator_HMI.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:40</Modified>
+          <Hash>245B1751D4C29B669</Hash>
+        </FileItem>
+        <FileItem Name="Main#FloorIndicator.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:40</Modified>
+          <Hash>134C7C785D2C7D9BF</Hash>
+        </FileItem>
+        <FileItem Name="Main#ReqPanelLift_HMI.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:40</Modified>
+          <Hash>2268B6D8E3AAB47D7</Hash>
+        </FileItem>
+        <FileItem Name="Main#ReqPanelLift.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:41</Modified>
+          <Hash>185335D9B64B215E1</Hash>
+        </FileItem>
+        <FileItem Name="Main#DoorSensor.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:41</Modified>
+          <Hash>333A92442E22D8BE</Hash>
+        </FileItem>
+        <FileItem Name="Main#DoorMove.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:41</Modified>
+          <Hash>3047CDC59AEACE9E</Hash>
+        </FileItem>
+        <FileItem Name="Main#Door_HMI.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:41</Modified>
+          <Hash>905B4E7570C78953</Hash>
+        </FileItem>
+        <FileItem Name="Main#Door.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:41</Modified>
+          <Hash>488729C5DBE8D5F7</Hash>
+        </FileItem>
+        <FileItem Name="Main#CallButton_HMI.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:41</Modified>
+          <Hash>843BB71A7DBE0F63</Hash>
+        </FileItem>
+        <FileItem Name="Main#CallButton.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:42</Modified>
+          <Hash>80801717379543FB</Hash>
+        </FileItem>
+        <FileItem Name="Main#MergeEvents.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:42</Modified>
+          <Hash>2141FA5E48E435D4B</Hash>
+        </FileItem>
+        <FileItem Name="Main#FloorCarElevator.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:42</Modified>
+          <Hash>153CFA277A899FB0</Hash>
+        </FileItem>
+        <FileItem Name="Main#FloorSensors.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:42</Modified>
+          <Hash>1074B88B5DA8B8F8</Hash>
+        </FileItem>
+        <FileItem Name="Main#SimpleModel.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:42</Modified>
+          <Hash>475C72BBD5F2B29B</Hash>
+        </FileItem>
+        <FileItem Name="Main#SimpleModel_HMI.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:43</Modified>
+          <Hash>181B24997EE24389A</Hash>
+        </FileItem>
+        <FileItem Name="Main#DummyControl.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:43</Modified>
+          <Hash>169ECE311E405F276</Hash>
+        </FileItem>
+        <FileItem Name="Main#Model.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:43</Modified>
+          <Hash>142D6D06ACB166A0</Hash>
+        </FileItem>
+        <FileItem Name="Main#Model_HMI.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:43</Modified>
+          <Hash>23687ED82CBDB5052</Hash>
+        </FileItem>
+        <FileItem Name="Main#SR.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:43</Modified>
+          <Hash>16458330EC6181355</Hash>
+        </FileItem>
+        <FileItem Name="Main#CROSSCOMM_SENDER_228DB9ED539E069FA.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:43</Modified>
+          <Hash>228DB9ED539E069FA</Hash>
+        </FileItem>
+        <FileItem Name="Main#CROSSCOMM_PEER_5515E6351BAA5AAD.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:44</Modified>
+          <Hash>5515E6351BAA5AAD</Hash>
+        </FileItem>
+        <FileItem Name="Main#CROSSCOMM_SENDER_109F2287364775F2E.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:44</Modified>
+          <Hash>109F2287364775F2E</Hash>
+        </FileItem>
+        <FileItem Name="Main#CROSSCOMM_PEER_55069742A55855BC.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:44</Modified>
+          <Hash>55069742A55855BC</Hash>
+        </FileItem>
+        <FileItem Name="Main#CROSSCOMM_SENDER_2423F3AD0B84C33D1.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:44</Modified>
+          <Hash>2423F3AD0B84C33D1</Hash>
+        </FileItem>
+        <FileItem Name="Main#CROSSCOMM_PEER_94F4E5BE24B51767.bin" Library="IEC61499.exe" BuildSnapshot="{18CFE7E5-BD74-4EDD-B6B7-726566F00B29}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:19:44</Modified>
+          <Hash>94F4E5BE24B51767</Hash>
+        </FileItem>
+        <LibraryItem Name="Runtime.Base" Version="22.1.0.17" />
+        <LibraryItem Name="SE.DPAC" Version="22.1.0.24" />
+        <LibraryItem Name="SE.Standard" Version="22.1.0.9" />
+        <LibraryItem Name="Standard.HMIExtensions" Version="22.1.0.5" />
+        <DeviceItem ID="ffce78e9-25c1-473e-9667-c6dcc3f3bf60" Hash="1543A787ADBB66963" />
+        <DeviceItem ID="db8a111d-5757-4c12-909a-c7c60fe0051b" Hash="204B5382AA089C53C" />
+      </FileGroup>
+      <Device Name="DEV1" ID="db8a111d-5757-4c12-909a-c7c60fe0051b" xmlns="http://tempuri.org/DeploySnapshot.xsd">
+        <FileItem Name="Basics/Main#CROSSCOMM_SENDER_228DB9ED539E069FA.bin" />
+        <FileItem Name="Basics/Main#CROSSCOMM_PEER_55069742A55855BC.bin" />
+        <FileItem Name="Basics/Main#CROSSCOMM_PEER_94F4E5BE24B51767.bin" />
+      </Device>
+      <Device Name="DEV0" ID="ffce78e9-25c1-473e-9667-c6dcc3f3bf60" xmlns="http://tempuri.org/DeploySnapshot.xsd">
+        <FileItem Name="HMIAccessors/Main#Lift_HMI.bin" />
+        <FileItem Name="Basics/Main#LiftMove.bin" />
+        <FileItem Name="Basics/Main#integEC.bin" />
+        <FileItem Name="Basics/Main#ChangeDetect_R.bin" />
+        <FileItem Name="Composites/Main#Lift.bin" />
+        <FileItem Name="HMIAccessors/Main#FloorIndicator_HMI.bin" />
+        <FileItem Name="Composites/Main#FloorIndicator.bin" />
+        <FileItem Name="Composites/Main#ReqPanelLift_HMI.bin" />
+        <FileItem Name="Composites/Main#ReqPanelLift.bin" />
+        <FileItem Name="Basics/Main#DoorSensor.bin" />
+        <FileItem Name="Basics/Main#DoorMove.bin" />
+        <FileItem Name="Composites/Main#Door_HMI.bin" />
+        <FileItem Name="Basics/Main#ChangeDetect_B.bin" />
+        <FileItem Name="Composites/Main#Door.bin" />
+        <FileItem Name="Composites/Main#CallButton_HMI.bin" />
+        <FileItem Name="Composites/Main#CallButton.bin" />
+        <FileItem Name="Basics/Main#MergeEvents.bin" />
+        <FileItem Name="Basics/Main#FloorCarElevator.bin" />
+        <FileItem Name="Composites/Main#FloorSensors.bin" />
+        <FileItem Name="Composites/Main#Model.bin" />
+        <FileItem Name="Basics/Main#Btn_lock.bin" />
+        <FileItem Name="Basics/Main#CabinControl.bin" />
+        <FileItem Name="Basics/Main#DoorControl.bin" />
+        <FileItem Name="Basics/Main#CROSSCOMM_PEER_5515E6351BAA5AAD.bin" />
+        <FileItem Name="Basics/Main#CROSSCOMM_SENDER_109F2287364775F2E.bin" />
+        <FileItem Name="Basics/Main#CROSSCOMM_SENDER_2423F3AD0B84C33D1.bin" />
+      </Device>
+    </DeployInformation>
+  </snapshot>
+  <snapshot guid="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" compiler="Default" created="2023-11-29T02:25:00" base="{00000000-0000-0000-0000-000000000000}">
+    <DeployInformation Type="Working">
+      <FileGroup Name="FileList" xmlns="http://tempuri.org/DeploySnapshot.xsd">
+        <FileItem Name="Main#Btn_lock.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:38</Modified>
+          <Hash>10437C62790440756</Hash>
+        </FileItem>
+        <FileItem Name="Main#CabinControl.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:38</Modified>
+          <Hash>199708C27ECE60ED9</Hash>
+        </FileItem>
+        <FileItem Name="Main#ChangeDetect_B.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:39</Modified>
+          <Hash>18706FCEDA86D4B32</Hash>
+        </FileItem>
+        <FileItem Name="Main#ChangeDetect_Int.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:39</Modified>
+          <Hash>1256D3CDE0DA6B2B8</Hash>
+        </FileItem>
+        <FileItem Name="Main#ChangeDetect_R.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:39</Modified>
+          <Hash>23880BEC4A86E0D0F</Hash>
+        </FileItem>
+        <FileItem Name="Main#DoorControl.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:39</Modified>
+          <Hash>74182C5B1B6FC7C7</Hash>
+        </FileItem>
+        <FileItem Name="Main#AND_88A3DD8EC65DD11C.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:39</Modified>
+          <Hash>88A3DD8EC65DD11C</Hash>
+        </FileItem>
+        <FileItem Name="Main#ResetDetect.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:40</Modified>
+          <Hash>63968595019FC175</Hash>
+        </FileItem>
+        <FileItem Name="Main#Lift_HMI.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:40</Modified>
+          <Hash>224FD5A4B46DEB24</Hash>
+        </FileItem>
+        <FileItem Name="Main#LiftMove.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:40</Modified>
+          <Hash>174AB2240361DE7E8</Hash>
+        </FileItem>
+        <FileItem Name="Main#integEC.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:40</Modified>
+          <Hash>1880B60C99BC0DF79</Hash>
+        </FileItem>
+        <FileItem Name="Main#Lift.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:40</Modified>
+          <Hash>171C2499138BB7CA3</Hash>
+        </FileItem>
+        <FileItem Name="Main#FloorIndicator_HMI.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:41</Modified>
+          <Hash>245B1751D4C29B669</Hash>
+        </FileItem>
+        <FileItem Name="Main#FloorIndicator.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:41</Modified>
+          <Hash>134C7C785D2C7D9BF</Hash>
+        </FileItem>
+        <FileItem Name="Main#ReqPanelLift_HMI.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:41</Modified>
+          <Hash>2268B6D8E3AAB47D7</Hash>
+        </FileItem>
+        <FileItem Name="Main#ReqPanelLift.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:41</Modified>
+          <Hash>185335D9B64B215E1</Hash>
+        </FileItem>
+        <FileItem Name="Main#DoorSensor.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:41</Modified>
+          <Hash>333A92442E22D8BE</Hash>
+        </FileItem>
+        <FileItem Name="Main#DoorMove.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:41</Modified>
+          <Hash>3047CDC59AEACE9E</Hash>
+        </FileItem>
+        <FileItem Name="Main#Door_HMI.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:41</Modified>
+          <Hash>905B4E7570C78953</Hash>
+        </FileItem>
+        <FileItem Name="Main#Door.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:42</Modified>
+          <Hash>488729C5DBE8D5F7</Hash>
+        </FileItem>
+        <FileItem Name="Main#CallButton_HMI.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:42</Modified>
+          <Hash>843BB71A7DBE0F63</Hash>
+        </FileItem>
+        <FileItem Name="Main#CallButton.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:42</Modified>
+          <Hash>80801717379543FB</Hash>
+        </FileItem>
+        <FileItem Name="Main#MergeEvents.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:42</Modified>
+          <Hash>2141FA5E48E435D4B</Hash>
+        </FileItem>
+        <FileItem Name="Main#FloorCarElevator.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:42</Modified>
+          <Hash>153CFA277A899FB0</Hash>
+        </FileItem>
+        <FileItem Name="Main#FloorSensors.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:43</Modified>
+          <Hash>1074B88B5DA8B8F8</Hash>
+        </FileItem>
+        <FileItem Name="Main#SimpleModel.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:43</Modified>
+          <Hash>475C72BBD5F2B29B</Hash>
+        </FileItem>
+        <FileItem Name="Main#SimpleModel_HMI.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:43</Modified>
+          <Hash>181B24997EE24389A</Hash>
+        </FileItem>
+        <FileItem Name="Main#DummyControl.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:43</Modified>
+          <Hash>169ECE311E405F276</Hash>
+        </FileItem>
+        <FileItem Name="Main#Model.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:43</Modified>
+          <Hash>142D6D06ACB166A0</Hash>
+        </FileItem>
+        <FileItem Name="Main#Model_HMI.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:43</Modified>
+          <Hash>23687ED82CBDB5052</Hash>
+        </FileItem>
+        <FileItem Name="Main#SR.bin" Library="IEC61499.exe" BuildSnapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" BaseSnapshot="{00000000-0000-0000-0000-000000000000}">
+          <Modified>2023-11-29T02:24:44</Modified>
+          <Hash>16458330EC6181355</Hash>
+        </FileItem>
+        <LibraryItem Name="Runtime.Base" Version="22.1.0.17" />
+        <LibraryItem Name="SE.DPAC" Version="22.1.0.24" />
+        <LibraryItem Name="SE.Standard" Version="22.1.0.9" />
+        <LibraryItem Name="Standard.HMIExtensions" Version="22.1.0.5" />
+        <DeviceItem ID="ffce78e9-25c1-473e-9667-c6dcc3f3bf60" Hash="5562F466BC2D60CA" />
+        <DeviceItem ID="db8a111d-5757-4c12-909a-c7c60fe0051b" />
+      </FileGroup>
+      <Device Name="DEV0" ID="ffce78e9-25c1-473e-9667-c6dcc3f3bf60" xmlns="http://tempuri.org/DeploySnapshot.xsd">
+        <FileItem Name="HMIAccessors/Main#Lift_HMI.bin" />
+        <FileItem Name="Basics/Main#LiftMove.bin" />
+        <FileItem Name="Basics/Main#integEC.bin" />
+        <FileItem Name="Basics/Main#ChangeDetect_R.bin" />
+        <FileItem Name="Composites/Main#Lift.bin" />
+        <FileItem Name="HMIAccessors/Main#FloorIndicator_HMI.bin" />
+        <FileItem Name="Composites/Main#FloorIndicator.bin" />
+        <FileItem Name="Composites/Main#ReqPanelLift_HMI.bin" />
+        <FileItem Name="Composites/Main#ReqPanelLift.bin" />
+        <FileItem Name="Basics/Main#DoorSensor.bin" />
+        <FileItem Name="Basics/Main#DoorMove.bin" />
+        <FileItem Name="Composites/Main#Door_HMI.bin" />
+        <FileItem Name="Basics/Main#ChangeDetect_B.bin" />
+        <FileItem Name="Composites/Main#Door.bin" />
+        <FileItem Name="Composites/Main#CallButton_HMI.bin" />
+        <FileItem Name="Composites/Main#CallButton.bin" />
+        <FileItem Name="Basics/Main#MergeEvents.bin" />
+        <FileItem Name="Basics/Main#FloorCarElevator.bin" />
+        <FileItem Name="Composites/Main#FloorSensors.bin" />
+        <FileItem Name="Composites/Main#Model.bin" />
+        <FileItem Name="Basics/Main#CabinControl.bin" />
+        <FileItem Name="Basics/Main#DoorControl.bin" />
+        <FileItem Name="Basics/Main#Btn_lock.bin" />
+      </Device>
+    </DeployInformation>
+  </snapshot>
+  <deployment>
+    <network_profile name="(Local Test)">
+      <device id="db8a111d-5757-4c12-909a-c7c60fe0051b">
+        <sref snapshot="{0D23689C-F219-4CF8-8EA6-F1EA4FA542CA}" state="ACTIVE_MODIFIED" />
+        <sref snapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" state="DEPLOYABLE" fullDeploy="true" />
+      </device>
+      <device id="ffce78e9-25c1-473e-9667-c6dcc3f3bf60">
+        <sref snapshot="{8CC24C31-40DD-4C6B-9894-416AC9E128DA}" state="ACTIVE" />
+      </device>
+    </network_profile>
+  </deployment>
+</baseline>
